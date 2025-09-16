@@ -1,0 +1,29 @@
+<html>
+   <head>
+      <title>Facebook Messages Cleaner</title>
+      <link rel="stylesheet" href="css/style.css">
+   </head>
+   <body ng-app="myapp" ng-controller="ctrl">
+      <div class="alert header">
+         <h5 class="text-center">Facebook Messages Cleaner</h5>
+      </div>
+      <!-- Section 2-->
+      <div id="section_2">
+         <div id="aa">
+            <a href="#" ng-click="delete()" class="btn btn-custom-pink btn-block">Begin Deletion</a>
+            <a href="#" ng-click="archive()" class="btn btn-default btn-block btn-secondary-custom">Archive Messages</a>
+            <a href="#" ng-click="unArchive()" class="btn btn-default btn-block btn-secondary-custom">UnArchive Messages</a>
+         </div>
+         <div id="bb">
+            <a target="_blank" class="btn btn-custom-pink btn-block" href="https://web.facebook.com/messages">Click To open Facebook Messages</a>
+         </div>
+      </div>
+      <div class="footer-text">
+         <p>Designed &amp; Developed By <a target="_blank" href="https://www.facebook.com/amiriqbalmahar">Amir Iqbal</a></p>
+         <p>For suggestions &amp; feedback, contact at <a href="mailto:amiriqbalmeharr@gmail.com" rel="nofollow">amiriqbalmeharr@gmail.com</a></p>
+      </div>
+      <script src="js/jquery.min.js"> </script>
+      <script src="js/angular.min.js"> </script>
+      <script src="js/popup.js"> </script>
+   </body>
+</html>
